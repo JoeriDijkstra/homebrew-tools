@@ -9,21 +9,21 @@ class Umlx < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.0.0/umlx_1.0.0_darwin_arm64.tar.gz"
-      sha256 "fede28359255a044526835755f544aacd06c3fa4b7337948e6e80ce8995f810c"
+      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.1.0/umlx_1.1.0_darwin_arm64.tar.gz"
+      sha256 "11bdfd08368b865b46ad14896551aa94aad6f23af0de8ab59f538bc6d6a8070a"
     else
-      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.0.0/umlx_1.0.0_darwin_amd64.tar.gz"
-      sha256 "5766bb4f29e637a98b4bf9e900cc025e08d4e63ba1884a22d61abcf6ae05f5c0"
+      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.1.0/umlx_1.1.0_darwin_amd64.tar.gz"
+      sha256 "fec426b171d8b48bd230f5ac413b86fbbb19acfe9ef1f1ac56b2895b38d8452a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.0.0/umlx_1.0.0_linux_arm64.tar.gz"
-      sha256 "b50e6163fab3fceabfd19c551b0c9f3f25a5225cee7e135c1228ab47d644fa93"
+      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.1.0/umlx_1.1.0_linux_arm64.tar.gz"
+      sha256 "12a9efefdac57a7cd193a00cd4aa3269571402335464596835c58d7a5bf5c179"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.0.0/umlx_1.0.0_linux_amd64.tar.gz"
-      sha256 "77980a34164d5579be06f9b1f5af8ae020abd8bc065daa0294a24b825b81f530"
+      url "https://github.com/JoeriDijkstra/umlx/releases/download/v1.1.0/umlx_1.1.0_linux_amd64.tar.gz"
+      sha256 "b2d61ed614bc93b6a1896f81fb9ae50cf4a1ea3aa43ecbeadd127af7a1e44cdb"
     end
   end
 
